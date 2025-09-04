@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "title": "Sony WH-1000XM5",
+    "category": "headphone",
+    "description": "Premium over-ear headphones with industry-leading noise cancellation and superior sound quality.",
+    "specifications": [
+      "40mm drivers",
+      "Active Noise Cancellation",
+      "30-hour battery life",
+      "Bluetooth 5.2",
+      "Touch controls"
+    ],
+    "price": 349.99,
+    "ratings": 4.8,
+    "total_ratings": 15230,
+    "image": "https://i.ibb.co.com/0yszcW3F/Sony-WH-1000-XM5.png"
+  },
+  {
+    "id": 2,
+    "title": "Bose QuietComfort 45",
+    "category": "headphone",
+    "description": "Comfortable wireless headphones with deep bass and adjustable noise cancellation.",
+    "specifications": [
+      "TriPort acoustic architecture",
+      "Adjustable EQ",
+      "24-hour battery life",
+      "USB-C charging"
+    ],
+    "price": 329.0,
+    "ratings": 4.7,
+    "total_ratings": 11890,
+    "image": "https://i.ibb.co.com/0RwnCCpd/Bose-Quiet-Comfort-45.png"
+  },
+  {
+    "id": 3,
+    "title": "Apple AirPods Pro (2nd Gen)",
+    "category": "earbuds",
+    "description": "Wireless earbuds with active noise cancellation and spatial audio support.",
+    "specifications": [
+      "Active Noise Cancellation",
+      "Transparency mode",
+      "Adaptive EQ",
+      "6-hour battery per charge"
+    ],
+    "price": 249.0,
+    "ratings": 4.6,
+    "total_ratings": 20350,
+    "image": "https://i.ibb.co.com/6cBkHGxN/Apple-Air-Pods-Pro-2nd-Gen.png"
+  },
+  {
+    "id": 4,
+    "title": "Samsung Galaxy Buds2 Pro",
+    "category": "earbuds",
+    "description": "Compact and comfortable earbuds with hi-fi sound and seamless device switching.",
+    "specifications": [
+      "24-bit Hi-Fi sound",
+      "ANC and Ambient Sound",
+      "IPX7 water resistance",
+      "Wireless charging"
+    ],
+    "price": 229.99,
+    "ratings": 4.5,
+    "total_ratings": 8750,
+    "image": "https://i.ibb.co.com/39jcLYYy/Samsung-Galaxy-Buds2-Pro.png"
+  },
+  {
+    "id": 5,
+    "title": "Jabra Elite 7 Active",
+    "category": "earbuds",
+    "description": "Sports-focused earbuds with custom fit and adjustable noise cancellation.",
+    "specifications": [
+      "ShakeGrip fit",
+      "ANC with HearThrough",
+      "8-hour battery life",
+      "IP57 waterproof"
+    ],
+    "price": 179.99,
+    "ratings": 4.4,
+    "total_ratings": 6420,
+    "image": "https://i.ibb.co.com/kVN2zrxh/Jabra-Elite-7-Active.png"
+  },
+  {
+    "id": 6,
+    "title": "Apple Watch Series 9",
+    "category": "wearables",
+    "description": "Smartwatch with advanced health tracking and seamless Apple ecosystem integration.",
+    "specifications": [
+      "Always-On Retina display",
+      "Blood oxygen monitoring",
+      "Heart rate tracking",
+      "Crash Detection"
+    ],
+    "price": 399.0,
+    "ratings": 4.8,
+    "total_ratings": 34210,
+    "image": "https://i.ibb.co.com/Mk1v2zFm/Apple-Watch-Series-9.png"
+  },
+  {
+    "id": 7,
+    "title": "Samsung Galaxy Watch 6",
+    "category": "wearables",
+    "description": "A feature-rich smartwatch with a sleek design and advanced health sensors.",
+    "specifications": [
+      "BioActive sensor",
+      "ECG and BP monitoring",
+      "Fitness tracking",
+      "IP68 water resistance"
+    ],
+    "price": 349.99,
+    "ratings": 4.7,
+    "total_ratings": 15670,
+    "image": "https://i.ibb.co.com/TMgxLTgp/Samsung-Galaxy-Watch6.png"
+  },
+  {
+    "id": 8,
+    "title": "Fitbit Sense 2",
+    "category": "wearables",
+    "description": "Smart fitness watch with stress management and sleep tracking.",
+    "specifications": [
+      "EDA sensor for stress",
+      "SpO2 monitoring",
+      "6+ day battery life",
+      "Built-in GPS"
+    ],
+    "price": 299.95,
+    "ratings": 4.5,
+    "total_ratings": 12380,
+    "image": "https://i.ibb.co.com/8gJ1f4Sh/Fitbit-Sense-2.png"
+  },
+  {
+    "id": 9,
+    "title": "Garmin Forerunner 255",
+    "category": "wearables",
+    "description": "GPS running watch with advanced training metrics for athletes.",
+    "specifications": [
+      "VO2 max tracking",
+      "Morning report",
+      "Up to 14-day battery",
+      "Music storage"
+    ],
+    "price": 349.99,
+    "ratings": 4.6,
+    "total_ratings": 8900,
+    "image": "https://i.ibb.co.com/Vpjz97nG/Garmin-Forerunner-255.png"
+  },
+  {
+    "id": 10,
+    "title": "JBL Charge 5",
+    "category": "speakers",
+    "description": "Portable Bluetooth speaker with bold sound and long battery life.",
+    "specifications": [
+      "40W output",
+      "IP67 waterproof",
+      "20-hour playtime",
+      "Powerbank function"
+    ],
+    "price": 179.95,
+    "ratings": 4.7,
+    "total_ratings": 19450,
+    "image": "https://i.ibb.co.com/jvzRDvP9/JBL-Charge-5.png"
+  },
+  {
+    "id": 11,
+    "title": "Sonos Roam",
+    "category": "speakers",
+    "description": "Smart portable speaker with Wi-Fi and Bluetooth connectivity.",
+    "specifications": [
+      "Automatic Trueplay",
+      "Voice assistant support",
+      "IP67 dustproof and waterproof",
+      "USB-C fast charging"
+    ],
+    "price": 179.0,
+    "ratings": 4.6,
+    "total_ratings": 8750,
+    "image": "https://i.ibb.co.com/xKvCKtFw/Sonos-Roam.png"
+  },
+  {
+    "id": 12,
+    "title": "Ultimate Ears Boom 3",
+    "category": "speakers",
+    "description": "Durable Bluetooth speaker with 360-degree sound and bold design.",
+    "specifications": [
+      "360-degree sound",
+      "IP67 waterproof",
+      "15-hour battery life",
+      "Magic Button controls"
+    ],
+    "price": 149.99,
+    "ratings": 4.5,
+    "total_ratings": 13200,
+    "image": "https://i.ibb.co.com/d06rZX4p/Ultimate-Ears-Boom-3.png"
+  },
+  {
+    "id": 13,
+    "title": "Marshall Emberton II",
+    "category": "speakers",
+    "description": "Compact portable speaker with rich sound and retro design.",
+    "specifications": [
+      "True Stereophonic sound",
+      "IP67 water resistance",
+      "30-hour battery life",
+      "Fast charging"
+    ],
+    "price": 169.99,
+    "ratings": 4.7,
+    "total_ratings": 9900,
+    "image": "https://i.ibb.co.com/Cjrd090/Marshall-Emberton-II.png"
+  },
+  {
+    "id": 14,
+    "title": "Beats Studio Pro",
+    "category": "headphone",
+    "description": "Wireless headphones with personalized spatial audio and premium comfort.",
+    "specifications": [
+      "Personalized Spatial Audio",
+      "ANC and Transparency Mode",
+      "40-hour battery life",
+      "USB-C charging"
+    ],
+    "price": 349.99,
+    "ratings": 4.5,
+    "total_ratings": 11200,
+    "image": "https://i.ibb.co.com/sdYvP1Bc/Beats-Studio-Pro.png"
+  },
+  {
+    "id": 15,
+    "title": "Sennheiser Momentum 4",
+    "category": "headphone",
+    "description": "Audiophile-grade headphones with adaptive noise cancellation and long battery life.",
+    "specifications": [
+      "42mm transducer system",
+      "Adaptive ANC",
+      "60-hour battery life",
+      "Customizable EQ"
+    ],
+    "price": 379.99,
+    "ratings": 4.8,
+    "total_ratings": 6500,
+    "image": "https://i.ibb.co.com/rGj80Gzj/Sennheiser-Momentum-4.png"
+  }
+]

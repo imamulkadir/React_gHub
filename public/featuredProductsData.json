@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title": "Sony WH-1000XM5",
+    "category": "headphone",
+    "description": "Premium over-ear headphones with industry-leading noise cancellation and superior sound quality.",
+    "specifications": [
+      "40mm drivers",
+      "Active Noise Cancellation",
+      "30-hour battery life",
+      "Bluetooth 5.2",
+      "Touch controls"
+    ],
+    "price": 349.99,
+    "ratings": 4.8,
+    "total_ratings": 15230,
+    "image": "https://i.ibb.co.com/0yszcW3F/Sony-WH-1000-XM5.png"
+  },
+  {
+    "id": 2,
+    "title": "Bose QuietComfort 45",
+    "category": "headphone",
+    "description": "Comfortable wireless headphones with deep bass and adjustable noise cancellation.",
+    "specifications": [
+      "TriPort acoustic architecture",
+      "Adjustable EQ",
+      "24-hour battery life",
+      "USB-C charging"
+    ],
+    "price": 329.0,
+    "ratings": 4.7,
+    "total_ratings": 11890,
+    "image": "https://i.ibb.co.com/0RwnCCpd/Bose-Quiet-Comfort-45.png"
+  },
+  {
+    "id": 3,
+    "title": "Apple AirPods Pro (2nd Gen)",
+    "category": "earbuds",
+    "description": "Wireless earbuds with active noise cancellation and spatial audio support.",
+    "specifications": [
+      "Active Noise Cancellation",
+      "Transparency mode",
+      "Adaptive EQ",
+      "6-hour battery per charge"
+    ],
+    "price": 249.0,
+    "ratings": 4.6,
+    "total_ratings": 20350,
+    "image": "https://i.ibb.co.com/6cBkHGxN/Apple-Air-Pods-Pro-2nd-Gen.png"
+  },
+  {
+    "id": 4,
+    "title": "Samsung Galaxy Buds2 Pro",
+    "category": "earbuds",
+    "description": "Compact and comfortable earbuds with hi-fi sound and seamless device switching.",
+    "specifications": [
+      "24-bit Hi-Fi sound",
+      "ANC and Ambient Sound",
+      "IPX7 water resistance",
+      "Wireless charging"
+    ],
+    "price": 229.99,
+    "ratings": 4.5,
+    "total_ratings": 8750,
+    "image": "https://i.ibb.co.com/39jcLYYy/Samsung-Galaxy-Buds2-Pro.png"
+  }
+]
