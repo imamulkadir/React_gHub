@@ -1,16 +1,26 @@
 import React from "react";
-import { FaStar } from "react-icons/fa";
-import addToLocalStorage from "../Utilities/addToDb";
+import { FaHeart, FaStar } from "react-icons/fa";
+import addToLocalStorage, { addToWishlist } from "../Utilities/addToDb";
+import { Link } from "react-router-dom";
 
 const Product = ({ product }) => {
   return (
     <div className="card h-96 shadow-sm lg:w-76">
-      <figure className="group lg:h-76 lg:w-76">
-        <img
-          src={product.image}
-          className="w-full object-contain transition-transform duration-300 group-hover:scale-105 lg:h-full lg:w-full"
-          alt={product.title}
-        />
+      <figure className="group relative lg:h-76 lg:w-76">
+        <Link to={`/product-details/${product.id}`}>
+          <img
+            src={product.image}
+            className="w-full object-contain transition-transform duration-300 group-hover:scale-105 lg:h-full lg:w-full"
+            alt={product.title}
+          />
+        </Link>
+        {/* Heart Icon */}
+        <button
+          onClick={() => addToWishlist(product.id)}
+          className="absolute top-2 right-2 z-10 rounded-full bg-white p-2 text-gray-500 shadow transition-transform hover:scale-110"
+        >
+          <FaHeart />
+        </button>
       </figure>
       <div className="card-body">
         <p className="flex items-center gap-1 text-sm text-gray-500">

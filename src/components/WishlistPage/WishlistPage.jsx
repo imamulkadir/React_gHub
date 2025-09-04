@@ -1,16 +1,52 @@
-import React, { useState } from "react";
-import { Link } from "react-router-dom";
-import { BsBagXFill } from "react-icons/bs";
+import React, { useEffect, useState } from "react";
+import { Link, useLoaderData } from "react-router-dom";
+import { BsArrowLeft, BsBagXFill, BsTrashFill } from "react-icons/bs";
+import { getFromWishlist } from "../Utilities/addToDb";
+import Product from "../Product/Product";
 
 const WishlistPage = () => {
-  const [wishlist, setWishlist] = useState(1);
+  const [wishlistCheck, setWishlistCheck] = useState(1);
+  const wishlist = useLoaderData();
+  const [wishlistItems, setWishlistItems] = useState([]);
+
+  useEffect(() => {
+    const storedWishlistIds = getFromWishlist();
+    const wishlistProducts = wishlist.filter((p) =>
+      storedWishlistIds.includes(p.id),
+    );
+    setWishlistItems(wishlistProducts);
+  }, [wishlist]);
+  console.log(wishlistItems);
+
+  const handleSetWishlistCheck = () => {
+    setWishlistCheck(0);
+    localStorage.removeItem("wishlist");
+  };
+
   return (
     <>
-      {wishlist > 0 ? (
+      {wishlistCheck > 0 ? (
         <div className="w-full bg-gray-100 py-10">
           <div className="mx-auto min-h-[58vh] w-full max-w-7xl">
+            <div className="my-4 flex justify-between px-4">
+              <Link to="/products">
+                <h2 className="flex cursor-pointer items-center gap-2 border border-transparent text-sm font-semibold text-black transition-all duration-300 hover:text-cyan-800">
+                  <BsArrowLeft /> Back to Products
+                </h2>
+              </Link>
+              <h2
+                onClick={() => handleSetWishlistCheck()}
+                className="flex cursor-pointer items-center gap-2 border border-transparent text-sm font-semibold text-black transition-all duration-300 hover:text-red-500"
+              >
+                Reset Wishlist <BsTrashFill />
+              </h2>
+            </div>
             <h2 className="mx-auto max-w-7xl px-4 text-2xl font-bold">
-              Wishlist
+              <div className="grid grid-cols-2 place-items-center gap-4 px-4 md:grid-cols-2 lg:grid-cols-4 lg:px-0">
+                {wishlistItems.map((wishlistItem) => (
+                  <Product key={wishlistItem.id} product={wishlistItem} />
+                ))}
+              </div>
             </h2>
           </div>
         </div>

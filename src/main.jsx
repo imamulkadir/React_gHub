@@ -9,6 +9,7 @@ import Products from "./components/Products/Products.jsx";
 import FeaturedProducts from "./components/FeaturedProducts/FeaturedProducts.jsx";
 import CartPage from "./components/CartPage/CartPage.jsx";
 import WishlistPage from "./components/WishlistPage/WishlistPage.jsx";
+import ProductDetails from "./components/ProductDetails/ProductDetails.jsx";
 
 const router = createBrowserRouter([
   {
@@ -38,6 +39,11 @@ const router = createBrowserRouter([
         path: "/wishlist",
         loader: () => fetch("/gadgetsData.json"),
         element: <WishlistPage />,
+      },
+      {
+        path: "/product-details/:productId",
+        element: <ProductDetails />,
+        loader: () => fetch("/gadgetsData.json"),
       },
     ],
   },
